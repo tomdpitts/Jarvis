@@ -1,0 +1,26 @@
+# Voice Chat — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Audio I/O
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# STT — mlx-whisper (Apple Silicon Neural Engine, 3-5x faster than CPU whisper)
+mlx-whisper>=0.4.0
+# faster-whisper>=1.2.0  # Alternative for non-Apple-Silicon (Jetson, etc.)
+
+# TTS — Kokoro ONNX
+kokoro-onnx>=0.4.0
+
+# LLM streaming
+httpx>=0.27.0
+
+# Wake-word VAD
+webrtcvad-wheels>=2.0.10
+
+# Optional: faster STT on Apple Silicon (see README)
+# mlx-whisper>=0.4.0
+
+# Optional: audio resampling (only needed if mic ≠ 16kHz)
+# librosa>=0.10.0
